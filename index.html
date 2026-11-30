@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fortnite Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="inicio">
+        <nav>
+            <a href="#inicio" class="logo">Fortnite</a>
+            <ul class="menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#novedades">Novedades</a></li>
+                <li><a href="#pase">Pase de Batalla</a></li>
+                <li><a href="#comunidad">Comunidad</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+        <section class="hero">
+            <h1>Salta al campo de batalla</h1>
+            <p>Descubre las últimas novedades, consigue tu <span>Pase de Batalla</span> y únete a la comunidad.</p>
+            <a href="#pase" class="boton">Ver Pase de Batalla</a>
+        </section>
+    </header>
+    <main>
+        <section id="novedades" class="seccion">
+            <h2>Novedades</h2>
+            <ul class="tarjetas">
+                <li>
+                    <img src="https://placehold.co/600x400/1b1035/7dd3fc?text=Nueva+Temporada" alt="Nueva temporada de Fortnite">
+                    <h3>Nueva Temporada</h3>
+                    <p>Explora un mapa renovado con nuevos puntos de interés y desafíos épicos.</p>
+                </li>
+                <li>
+                    <img src="https://placehold.co/600x400/1b1035/c084fc?text=Armas" alt="Nuevas armas en Fortnite">
+                    <h3>Arsenal Actualizado</h3>
+                    <p>Prueba las nuevas armas y objetos para dominar cada partida.</p>
+                </li>
+                <li>
+                    <img src="https://placehold.co/600x400/1b1035/7dd3fc?text=Eventos" alt="Eventos especiales de Fortnite">
+                    <h3>Eventos Especiales</h3>
+                    <p>Participa en eventos en vivo y consigue recompensas exclusivas.</p>
+                </li>
+            </ul>
+        </section>
+        <section id="pase" class="seccion">
+            <h2>Pase de Batalla</h2>
+            <article class="pase-contenido">
+                <img src="https://placehold.co/700x400/24123a/a78bfa?text=Pase+de+Batalla" alt="Pase de Batalla de Fortnite">
+                <section class="pase-info">
+                    <h3>Desbloquea recompensas</h3>
+                    <p>Sube de nivel y consigue trajes, gestos y accesorios únicos en cada temporada.</p>
+                    <ul>
+                        <li>Más de 100 recompensas</li>
+                        <li>Trajes exclusivos</li>
+                        <li>Misiones semanales</li>
+                    </ul>
+                    <button type="button" onclick="alert('Pase de Batalla agregado a tu lista.')">Obtener Pase</button>
+                </section>
+            </article>
+        </section>
+        <section id="comunidad" class="seccion">
+            <h2>Comunidad</h2>
+            <ul class="comunidad-grid">
+                <li>
+                    <h3>Torneos</h3>
+                    <p>Compite con jugadores de todo el mundo y demuestra tu habilidad.</p>
+                </li>
+                <li>
+                    <h3>Modo Creativo</h3>
+                    <p>Crea tus propias islas y comparte experiencias con tus amigos.</p>
+                </li>
+                <li>
+                    <h3>Escuadrones</h3>
+                    <p>Forma equipo, comunica estrategias y busca la Victoria Magistral.</p>
+                </li>
+                <li>
+                    <h3>Noticias</h3>
+                    <p>Mantente al día con las actualizaciones y anuncios oficiales.</p>
+                </li>
+            </ul>
+        </section>
+        <section id="contacto" class="seccion">
+            <h2>Contacto</h2>
+            <p>Suscríbete a nuestro boletín para recibir noticias y novedades.</p>
+            <form class="formulario" action="#" method="post" onsubmit="event.preventDefault(); alert('Gracias por suscribirte.');">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" required>
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" name="correo" required>
+                <button type="submit">Suscribirse</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Fortnite Fan Page. <a href="#inicio">Volver arriba</a></p>
+    </footer>
+</body>
+</html>
